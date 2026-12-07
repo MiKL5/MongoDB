@@ -47,5 +47,7 @@
         "titleBar.inactiveBackground": "#023430",
         "titleBar.inactiveForeground": "#7A918C"
     },
-    "peacock.color": "#00ED64"
+    "peacock.color": "#00ED64",
+    "python-envs.defaultEnvManager": "ms-python.python:conda",
+    "python-envs.defaultPackageManager": "ms-python.python:conda"
 }
